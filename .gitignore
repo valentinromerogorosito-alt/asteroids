@@ -9,6 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# Files genreated for tests
+# Files generated for tests
 game_state.jsonl
-
+game_events.jsonl
